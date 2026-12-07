@@ -1,6 +1,6 @@
 {
   "name": "react-component-name",
-  "version": "0.0.194",
+  "version": "0.0.195",
   "description": "Get a React component name from Fiber",
   "keywords": [
     "react",
